@@ -1,0 +1,6 @@
+,BlackPoint,FusariumFootRot,HealthyLeaf,LeafBlight,WheatBlast
+BlackPoint,30,0,1,0,0
+FusariumFootRot,0,24,0,0,0
+HealthyLeaf,0,0,25,0,0
+LeafBlight,0,2,1,34,0
+WheatBlast,0,0,0,0,31
